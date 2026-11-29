@@ -15,6 +15,7 @@ Hai skill kia trả lời câu "làm theo thứ tự nào". Skill này trả l�
 | Tiêu cự khi máy chuyển động, tốc độ khung, góc màn trập và nhoè chuyển động, đổi nét, tính cách của tay cầm, gimbal, dolly, ống anamorphic | `references/lens-and-camera.md` |
 | Bối cảnh, đạo cụ, trang phục, màu mang nghĩa, chất liệu và tuổi của vật, thời kỳ. Giữ cùng một căn phòng và một bộ đồ qua nhiều shot | `references/production-design.md` |
 | Chọn lối kể cho cả phim: máy tĩnh khung như tranh, tiết chế, thời gian dài, hồi hộp bằng thông tin. Mỗi lối gồm những quyết định kỹ thuật nào | `references/director-approaches.md` |
+| Phim từ ảnh tối giản (một vật nhỏ, trời hay tường trơn): chuyển động i2v nào không phá khoảng trống, độ dài shot, nối theo màu và vị trí chủ thể, khép bằng khung lặp lại khung mở | `references/minimal-film.md` |
 | Ánh sáng có nguồn gốc, khớp ánh sáng giữa các shot cùng cảnh, giờ trong ngày làm cấu trúc, nguồn sáng di chuyển, đêm còn đọc được | `references/light-in-motion.md` |
 | Bảng màu theo đoạn phim, khớp màu các clip sinh riêng, thứ tự chỉnh màu, hạt và bloom, giao cho điện thoại | `references/color-and-grade.md` |
 | Cắt ở đâu, nối kiểu gì, đường mắt qua chỗ cắt, nhịp, xử lý thời gian, dựng từ clip i2v | `references/editing.md` |
@@ -35,7 +36,7 @@ Thứ đã có ở chỗ khác thì không lặp ở đây:
 | Chọn loại phim, viết G0 | `../t1to9-film/references/film-types.md`, `g0-script.md` |
 | Beat grid, voice timing | `../code-motion-video/references/audio-timing.md` |
 | Lệch pha giữa các lớp, vật lý theo vật liệu trong motion code | `../code-motion-video/references/motion-language.md` |
-| Ánh sáng, tiêu cự, màu, bố cục cho **một ảnh tĩnh** | repo `t1-visual-knowledge`, `system/02`, `11`, `12` |
+| Ánh sáng, tiêu cự, màu, bố cục cho **một ảnh tĩnh** | repo `t1-visual-knowledge`, `system/02`, `11`, `12`; ảnh tối giản ở `system/15` |
 | Sách điện ảnh gốc | MCP `film-library`, cách tra ở `../t1to9-film/references/sources.md` |
 
 ## Cách dùng một file

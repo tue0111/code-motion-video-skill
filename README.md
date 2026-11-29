@@ -20,6 +20,7 @@ skills/film-craft/
     lens-and-camera.md           tốc độ khung, màn trập và nhoè, tiêu cự khi máy động, đổi nét, cách giữ máy
     production-design.md         bối cảnh, đạo cụ, trang phục, màu mang nghĩa, tài sản chủ giữ phòng và áo qua các shot
     director-approaches.md       các lối kể, mỗi lối là một bộ quyết định kỹ thuật
+    minimal-film.md              phim từ ảnh tối giản: máy khoá, một chuyển động, nối theo màu và vị trí, khép bằng khung lặp
     light-in-motion.md           ánh sáng có nguồn gốc, khớp sáng giữa các shot, nguồn sáng di chuyển
     color-and-grade.md           color script, khớp màu clip i2v, thứ tự chỉnh màu, giao cho điện thoại
     editing.md                   điểm cắt, kiểu nối, đường mắt, nhịp, thời gian, dựng từ clip i2v
