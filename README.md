@@ -46,7 +46,8 @@ Skill chỉ điều phối. Kiến thức nằm ở nguồn và skill dạy các
 skills/t1to9-film/
   SKILL.md                 bảng nguồn, cổng G0–G6, 9 luật cứng, giao thức chi tiền
   references/              sources, gates, g0-script, film-types (8 loại), camera-moves (46 chuyển động),
-                           prompts, cut-grammar, qa, case-mua-he-cuoi-cap, case-montage-anime-39s
+                           prompts, cut-grammar, qa, case-mua-he-cuoi-cap, case-montage-anime-39s,
+                           case-montage-tien-hiep-77s
   templates/               g0.md, shots.json, ledger.md, approvals.md, paths.example.md
   scripts/film_qa.py       lint, diff, ranges, color, loudness, freeze
   LICENSE                  MIT (chỉ chữ và code của skill)
